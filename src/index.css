@@ -1,0 +1,17 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: #e8edf5;
+  color: #1a2540;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #e8edf5; }
+::-webkit-scrollbar-thumb { background: #b0bdd0; border-radius: 3px; }
